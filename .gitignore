@@ -1,0 +1,7 @@
+__pycache__/
+.paxos/
+*.pyc
+*.log
+playlist_*.txt
+.DS_Store
+*.zip
