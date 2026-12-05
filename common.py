@@ -13,10 +13,10 @@ def address(node):
 
 
 def delay_range():
-    return 3, 6
+    return 2, 3
 
 def delay():
-    return random.uniform(3, 6)
+    return random.uniform(2, 3)
 
 def preference(node, song):
     digit = str(song)[node - 1]
